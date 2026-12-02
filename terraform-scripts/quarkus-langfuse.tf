@@ -48,7 +48,6 @@ variable "langfuse_os_jvm_combos" {
     java_version = number
   }))
   default = [
-    { os = "ubuntu-latest", java_version = 17 },
     { os = "ubuntu-latest", java_version = 21 },
     { os = "ubuntu-latest", java_version = 25 }
   ]
