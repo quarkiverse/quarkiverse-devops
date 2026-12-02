@@ -1,8 +1,8 @@
 # Create repository
 resource "github_repository" "quarkus_langfuse" {
-  name                   = "quarkus-langfuse"
-  description            = "Langfuse helps you ship AI Agents/Products from prototype to production and beyond."
-  homepage_url           = "https://docs.quarkiverse.io/quarkus-langfuse/dev"
+  name                   = "quarkus-ai-telemetry"
+  description            = "Quarkus extensions for AI observability, tracing and evaluation"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-ai-telemetry/dev"
   allow_update_branch    = true
   archive_on_destroy     = true
   delete_branch_on_merge = true
@@ -11,7 +11,7 @@ resource "github_repository" "quarkus_langfuse" {
   allow_merge_commit     = false
   allow_rebase_merge     = false
   allow_auto_merge       = true
-  topics                 = ["quarkus-extension", "quarkus", "langfuse", "ai", "java", "evaluation", "agents", "observability"]
+  topics                 = ["quarkus-extension", "quarkus", "langfuse", "ai", "java", "evaluation", "agents", "observability", "telemetry", "opentelemetry"]
 }
 
 resource "github_repository_vulnerability_alerts" "quarkus_langfuse" {
@@ -21,8 +21,8 @@ resource "github_repository_vulnerability_alerts" "quarkus_langfuse" {
 
 # Create team
 resource "github_team" "quarkus_langfuse" {
-  name           = "quarkiverse-langfuse"
-  description    = "langfuse team"
+  name           = "quarkiverse-ai-telemetry"
+  description    = "Quarkiverse team for the Quarkus AI Telemetry extensions"
   privacy        = "closed"
   parent_team_id = data.github_team.quarkiverse_members.id
 }
