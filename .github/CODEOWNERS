@@ -187,6 +187,7 @@ terraform-scripts/quarkus-sonify.tf                             @quarkiverse/qua
 terraform-scripts/quarkus-spdx.tf                               @quarkiverse/quarkiverse-spdx
 terraform-scripts/quarkus-sshd.tf                               @quarkiverse/quarkiverse-sshd
 terraform-scripts/quarkus-systemd-notify.tf                     @quarkiverse/quarkiverse-systemd-notify
+terraform-scripts/quarkus-tandem.tf                             @quarkiverse/quarkiverse-tandem
 terraform-scripts/quarkus-tekton-client.tf                      @quarkiverse/quarkiverse-tekton-client
 terraform-scripts/quarkus-tekton.tf                             @quarkiverse/quarkiverse-tekton
 terraform-scripts/quarkus-temporal.tf                           @quarkiverse/quarkiverse-temporal
