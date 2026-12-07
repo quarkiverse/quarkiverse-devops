@@ -35,7 +35,7 @@ resource "github_team_repository" "quarkus_bucket4j" {
 
 # Add users to the team
 resource "github_team_membership" "quarkus_bucket4j" {
-  for_each = { for tm in ["rmanibus"] : tm => tm }
+  for_each = { for tm in ["rmanibus", "melloware", "omatheusmesmo"] : tm => tm }
   team_id  = github_team.quarkus_bucket4j.id
   username = each.value
   role     = "maintainer"
