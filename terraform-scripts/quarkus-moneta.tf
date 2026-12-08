@@ -32,7 +32,7 @@ resource "github_team_repository" "quarkus_moneta" {
 
 # Add users to the team
 resource "github_team_membership" "quarkus_moneta" {
-  for_each = { for tm in ["andlinger", "holzleitner"] : tm => tm }
+  for_each = { for tm in ["andlinger", "holzleitner", "melloware"] : tm => tm }
   team_id  = github_team.quarkus_moneta.id
   username = each.value
   role     = "maintainer"
