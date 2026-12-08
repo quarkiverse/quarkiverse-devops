@@ -35,7 +35,7 @@ resource "github_team_repository" "quarkus_mapstruct" {
 
 # Add users to the team
 resource "github_team_membership" "quarkus_mapstruct" {
-  for_each = { for tm in ["Postremus"] : tm => tm }
+  for_each = { for tm in ["Postremus","melloware"] : tm => tm }
   team_id  = github_team.quarkus_mapstruct.id
   username = each.value
   role     = "maintainer"
