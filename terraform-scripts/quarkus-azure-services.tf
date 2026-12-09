@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_azure_services" {
   name                   = "quarkus-azure-services"
   description            = "Quarkus extensions for Azure services"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-azure-services/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_discussions        = true

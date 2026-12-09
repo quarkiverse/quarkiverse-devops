@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_logging_logback" {
   name                   = "quarkus-logging-logback"
   description            = "Quarkus Logback extension"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-logging-logback/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

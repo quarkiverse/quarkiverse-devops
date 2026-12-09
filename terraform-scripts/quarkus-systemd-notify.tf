@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_systemd_notify" {
   name                   = "quarkus-systemd-notify"
   description            = "This extension enables integrating systemd-notify with Quarkus"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-systemd-notify/dev"
   allow_update_branch    = true
   archive_on_destroy     = true
   delete_branch_on_merge = true

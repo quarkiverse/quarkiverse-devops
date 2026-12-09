@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_kerberos" {
   name                   = "quarkus-kerberos"
   description            = "Quarkus Kerberos extension"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-kerberos/dev"
   allow_update_branch    = true
   archive_on_destroy     = true
   delete_branch_on_merge = true

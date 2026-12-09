@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_dashbuilder" {
   name                   = "quarkus-dashbuilder"
   description            = "Enable creation of dashboards using local and remote data with DashBuilder"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-dashbuilder/dev"
   allow_update_branch    = true
   archive_on_destroy     = true
   delete_branch_on_merge = true

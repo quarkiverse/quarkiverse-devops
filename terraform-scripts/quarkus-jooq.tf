@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_jooq" {
   name                   = "quarkus-jooq"
   description            = "Quarkus Jooq Extension"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-jooq/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

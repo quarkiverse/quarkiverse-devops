@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_scala3" {
   name                   = "quarkus-scala3"
   description            = "Quarkus Extension to support Scala 3"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-scala3/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

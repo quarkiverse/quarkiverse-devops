@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_github_api" {
   name                   = "quarkus-github-api"
   description            = "Quarkus extension for the Hub4j GitHub API"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-github-api/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

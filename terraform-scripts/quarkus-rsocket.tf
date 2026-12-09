@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_rsocket" {
   name                   = "quarkus-rsocket"
   description            = "Quarkus RSocket extension"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-rsocket/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

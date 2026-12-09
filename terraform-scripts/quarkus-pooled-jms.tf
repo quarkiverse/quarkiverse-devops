@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_pooled_jms" {
   name                   = "quarkus-pooled-jms"
   description            = "Quarkus extension for a JMS Connection pool for messaging applications supporting JMS 1.1 and 2.0 clients"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-pooled-jms/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_arthas" {
   name                   = "quarkus-arthas"
   description            = "Arthas is a Java Diagnostic tool open sourced by Alibaba. Arthas allows developers to troubleshoot production issues for Java applications without modifying code or restarting servers."
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-arthas/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

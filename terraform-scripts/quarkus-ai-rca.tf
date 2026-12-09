@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_telemetry_ai" {
   name                   = "quarkus-ai-rca"
   description            = "LLM-powered root-cause analysis of distributed telemetry data using Quarkus, LangChain4j, and Grafana LGTM via MCP"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-ai-rca/dev"
   allow_update_branch    = true
   archive_on_destroy     = true
   delete_branch_on_merge = true

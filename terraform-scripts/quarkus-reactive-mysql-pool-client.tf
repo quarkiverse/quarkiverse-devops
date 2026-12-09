@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_reactive_mysql_pool_client" {
   name                   = "quarkus-reactive-mysql-pool-client"
   description            = "Reactive MySQL Pool client for Quarkus"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-reactive-mysql-pool-client/dev"
   allow_update_branch    = true
   archive_on_destroy     = true
   delete_branch_on_merge = true
