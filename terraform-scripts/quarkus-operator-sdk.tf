@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_operator_sdk" {
   name                   = "quarkus-operator-sdk"
   description            = "Quarkus Extension to create Kubernetes Operators in Java using the Java Operator SDK (https://github.com/java-operator-sdk/java-operator-sdk) project"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-operator-sdk/dev/index.html"
   allow_update_branch    = false
   allow_merge_commit     = false
   archive_on_destroy     = true
