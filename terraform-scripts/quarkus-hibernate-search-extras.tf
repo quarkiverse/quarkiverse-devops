@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_hibernate_search_extras" {
   name                   = "quarkus-hibernate-search-extras"
   description            = "Quarkus Hibernate Search Extras extensions"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-hibernate-search-extras/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

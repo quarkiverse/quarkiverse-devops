@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_jdbc_sqlite" {
   name                   = "quarkus-jdbc-sqlite"
   description            = "Basic SQLite driver for Quarkus with Agroal and native mode support"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-jdbc-sqlite/dev"
   archive_on_destroy     = true
   allow_update_branch    = true
   delete_branch_on_merge = true

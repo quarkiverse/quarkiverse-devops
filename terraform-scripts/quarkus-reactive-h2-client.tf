@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_reactive_h2_client" {
   name                   = "quarkus-reactive-h2-client"
   description            = "Reactive H2 client for Quarkus"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-reactive-h2-client/dev"
   allow_update_branch    = true
   archive_on_destroy     = true
   delete_branch_on_merge = true

@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_morphia" {
   name                   = "quarkus-morphia"
   description            = "Quarkus Morphia Extension (MongoDB object-document mapper in Java based on mongodb/mongo-java-driver)"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-morphia/dev"
   allow_update_branch    = true
   archive_on_destroy     = true
   delete_branch_on_merge = true

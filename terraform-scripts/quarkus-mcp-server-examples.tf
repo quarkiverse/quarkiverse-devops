@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_mcp_servers" {
   name                   = "quarkus-mcp-server-examples"
   description            = "Model Context Protocol Servers in Quarkus"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-mcp-server-examples/dev"
   allow_update_branch    = true
   archive_on_destroy     = true
   delete_branch_on_merge = true

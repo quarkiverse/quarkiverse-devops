@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_jef" {
   name                   = "quarkus-jef"
   description            = "Java Embedded Framework - provides access from java for hardware and one board computers like Raspberry Pi, Orange Pi, Banana Pi and etc. to control SPI / I2C / GPIO or Serial ports"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-jef/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

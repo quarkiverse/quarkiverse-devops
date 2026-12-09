@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_mfa" {
   name                   = "quarkus-mfa"
   description            = "Enhanced Form Based Authentication with TOTP MFA for both HTML and JSON based authentication"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-mfa/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

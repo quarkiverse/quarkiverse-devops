@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_qute_web" {
   name                   = "quarkus-qute-web"
   description            = "Automatically expose Qute templates via HTTP"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-qute-web/dev"
   allow_update_branch    = true
   archive_on_destroy     = true
   delete_branch_on_merge = true

@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_jsch" {
   name                   = "quarkus-jsch"
   description            = "Quarkus JSch extension"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-jsch/dev"
   allow_update_branch    = true
   archive_on_destroy     = true
   delete_branch_on_merge = true

@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_config_extensions" {
   name                   = "quarkus-config-extensions"
   description            = "Quarkus extensions to support additional configuration sources"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-config-extensions/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

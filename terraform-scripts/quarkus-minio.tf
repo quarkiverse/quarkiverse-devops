@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_minio" {
   name                   = "quarkus-minio"
   description            = "Minio (https://min.io) Client Quarkus Extension"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-minio/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true

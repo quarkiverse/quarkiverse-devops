@@ -2,6 +2,7 @@
 resource "github_repository" "quarkus_doma" {
   name                   = "quarkus-doma"
   description            = "Quarkus Doma Extension"
+  homepage_url           = "https://docs.quarkiverse.io/quarkus-doma/dev"
   archive_on_destroy     = true
   delete_branch_on_merge = true
   has_issues             = true
