@@ -38,6 +38,14 @@ resource "github_team_membership" "quarkus_mcp_server" {
   role     = "maintainer"
 }
 
+# Add admin users
+resource "github_repository_collaborator" "quarkus_mcp_server" {
+  for_each   = { for tm in ["mkouba"] : tm => tm }
+  repository = github_repository.quarkus_mcp_server.name
+  username   = each.value
+  permission = "admin"
+}
+
 # Protect main branch using a ruleset
 resource "github_repository_ruleset" "quarkus_mcp_server" {
   name        = "main"
