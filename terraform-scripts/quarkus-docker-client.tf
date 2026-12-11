@@ -32,10 +32,18 @@ resource "github_team_repository" "quarkus_docker_client" {
 
 # Add users to the team
 resource "github_team_membership" "quarkus_docker_client" {
-  for_each = { for tm in ["zZHorizonZz"] : tm => tm }
+for_each = { for tm in ["zZHorizonZz", "matheusandre1"] : tm => tm }
   team_id  = github_team.quarkus_docker_client.id
   username = each.value
   role     = "maintainer"
+}
+
+# Enable apps in repository
+resource "github_app_installation_repository" "quarkus_docker_client" {
+  for_each = { for app in [local.applications.renovate] : app => app }
+  # The installation id of the app (in the organization).
+  installation_id = each.value
+  repository      = github_repository.quarkus_docker_client.name
 }
 
 # Protect main branch using a ruleset
