@@ -192,6 +192,7 @@ terraform-scripts/quarkus-tandem.tf                             @quarkiverse/qua
 terraform-scripts/quarkus-tekton-client.tf                      @quarkiverse/quarkiverse-tekton-client
 terraform-scripts/quarkus-tekton.tf                             @quarkiverse/quarkiverse-tekton
 terraform-scripts/quarkus-temporal.tf                           @quarkiverse/quarkiverse-temporal
+terraform-scripts/quarkus-test-html.tf                          @quarkiverse/quarkiverse-test-html
 terraform-scripts/quarkus-tika.tf                               @quarkiverse/quarkiverse-tika
 terraform-scripts/quarkus-topaz.tf                              @quarkiverse/quarkiverse-topaz
 terraform-scripts/quarkus-undertow-websockets.tf                @quarkiverse/quarkiverse-undertow-websockets
