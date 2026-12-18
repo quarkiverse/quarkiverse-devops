@@ -128,6 +128,7 @@ terraform-scripts/quarkus-morphia.tf                            @quarkiverse/qua
 terraform-scripts/quarkus-multitenancy.tf                       @quarkiverse/quarkiverse-multitenancy
 terraform-scripts/quarkus-mutation-testing.tf                   @quarkiverse/quarkiverse-mutation-testing
 terraform-scripts/quarkus-mybatis.tf                            @quarkiverse/quarkiverse-mybatis
+terraform-scripts/quarkus-nabu.tf                               @quarkiverse/quarkiverse-nabu
 terraform-scripts/quarkus-nagios.tf                             @quarkiverse/quarkiverse-nagios
 terraform-scripts/quarkus-neo4j.tf                              @quarkiverse/quarkiverse-neo4j
 terraform-scripts/quarkus-network-capture.tf                    @quarkiverse/quarkiverse-network-capture
