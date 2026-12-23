@@ -160,6 +160,7 @@ terraform-scripts/quarkus-primefaces.tf                         @quarkiverse/qua
 terraform-scripts/quarkus-proxy-wasm.tf                         @quarkiverse/quarkiverse-proxy-wasm
 terraform-scripts/quarkus-pusher-beams.tf                       @quarkiverse/quarkiverse-pusher-beams
 terraform-scripts/quarkus-qdrant.tf                             @quarkiverse/quarkiverse-qdrant
+terraform-scripts/quarkus-qeex.tf                               @quarkiverse/quarkiverse-qeex
 terraform-scripts/quarkus-qubit.tf                              @quarkiverse/quarkiverse-qubit
 terraform-scripts/quarkus-queryable.tf                          @quarkiverse/quarkiverse-queryable
 terraform-scripts/quarkus-quickjs4j.tf                          @quarkiverse/quarkiverse-quickjs4j
